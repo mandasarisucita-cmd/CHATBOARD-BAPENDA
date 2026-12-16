@@ -1,0 +1,5 @@
+# Mencegah file sumber dokumen internal ikut terunggah ke deployment publik Vercel
+knowledge-base/internal/
+.env*.local
+scripts/
+docs/
